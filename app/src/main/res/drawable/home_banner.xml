@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+
+    <!-- Warm Gradient Background -->
+    <path
+        android:pathData="M0,0h200v100h-200z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="200"
+                android:endY="100"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#4E2A1E" />
+                <item android:offset="0.5" android:color="#5D4037" />
+                <item android:offset="1.0" android:color="#3E2723" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Background Apartment Buildings Silhouettes -->
+    <path
+        android:fillColor="#2C1D11"
+        android:pathData="M15,30h35v70h-35z M55,20h40v80h-40z M100,35h30v65h-30z M135,15h45v85h-45z" />
+
+    <!-- Apartment Windows & Balconies -->
+    <path
+        android:fillColor="#F5E6D3"
+        android:pathData="
+            M22,38h8v10h-8z M35,38h8v10h-8z
+            M22,54h8v10h-8z M35,54h8v10h-8z
+            M22,70h8v10h-8z M35,70h8v10h-8z
+
+            M62,28h10v12h-10z M78,28h10v12h-10z
+            M62,46h10v12h-10z M78,46h10v12h-10z
+            M62,64h10v12h-10z M78,64h10v12h-10z
+
+            M106,42h7v9h-7z M117,42h7v9h-7z
+            M106,56h7v9h-7z M117,56h7v9h-7z
+            M106,70h7v9h-7z M117,70h7v9h-7z
+
+            M142,24h12v12h-12z M160,24h12v12h-12z
+            M142,42h12v12h-12z M160,42h12v12h-12z
+            M142,60h12v12h-12z M160,60h12v12h-12z
+        " />
+
+    <!-- Balcony Railings -->
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="
+            M60,40h30v2h-30z M60,58h30v2h-30z M60,76h30v2h-30z
+            M140,36h34v2h-34z M140,54h34v2h-34z M140,72h34v2h-34z
+        " />
+</vector>
